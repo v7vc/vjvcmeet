@@ -31,7 +31,7 @@ git add .
 git commit -m "Initial commit: VJVC video conference app"
 
 # Remote را اضافه کنید
-git remote add origin https://github.com/YOUR_USERNAME/vjvc.git
+git remote add origin https://github.com/v7vc/vjvc.git
 
 # یا اگر SSH استفاده می‌کنید:
 git remote add origin git@github.com:YOUR_USERNAME/vjvc.git
